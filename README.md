@@ -120,7 +120,7 @@
 
 ## Обучение и сертификаты
 
-- [Применение техник тест-дизайна](https://stepik.org/cert/3386978)
+- [Применение техник тест-дизайна](https://github.com/motherOfDragonflys/motherOfDragonflys/blob/main/stepik-Тест-дизайн.pdf)
 - [Инженер по тестированию: от новичка до автоматизатора](https://github.com/motherOfDragonflys/motherOfDragonflys/blob/main/Сертификат_RU_Лиджиева_2026-22302-007.pdf)
 
 
